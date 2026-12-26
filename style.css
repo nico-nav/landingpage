@@ -1,0 +1,167 @@
+/* bckg styling */
+
+
+body{
+    margin:0;
+    padding:0;
+}
+.headerSect{
+ background-color:#000000;
+ margin:0;
+  color:rgb(226, 226, 226);
+ a{
+     text-decoration:none;
+     color: white;
+ }
+ a:hover{
+    color:#6dc4c5;
+
+}
+ h1{
+    color:white;
+ }
+}
+.centerContent{
+   background-color:#c4c4c4;
+ margin:0;
+  color:rgb(0, 0, 0);
+
+  h1,h2,h4{
+    color:rgb(16, 16, 16);
+ }
+
+}
+
+.latestWork{
+    background-color:#858585;
+  color:rgb(16, 16, 16);
+    margin:0;
+    display:flex;
+    flex-direction:column;
+ a:hover{
+    color:#6dc4c5;
+}
+a{
+    color:black;
+}
+}
+
+
+/* contents!! */
+
+
+
+/* header styling */
+
+.header{
+display:flex;
+ justify-content:center;
+ align-items:center;
+ margin: 0 10em;
+ flex-wrap:wrap;
+}
+
+.headerItem{
+    margin:0 0 0 5em;
+    padding: 0.5em 0;
+}
+
+h1{
+    margin:0;
+}
+.logo{
+    flex-grow:1;
+}
+
+/* hero styling */
+
+.centertext{
+    margin:0;
+    padding:0;
+    justify-content:center;
+}
+
+.center{
+    display:flex;
+    flex-direction:row;
+    justify-content:space-between;
+    align-items:center;
+    margin: 0em 10em;
+    padding: 4em 0;
+}
+.centertext{
+    display:flex;
+    flex-direction:column;
+    align-self:flex-start;
+    flex-grow:1;
+h1{
+ align-self:center;
+}
+
+h2{
+    align-self:center;
+      margin:0;
+    padding:0;
+}
+
+h4{
+    margin:0;
+    padding:0;
+}
+}
+
+.center img{
+    height: 20em;
+}
+
+.qualifications{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+.qualifications img{
+    height: 3.5em;
+    margin: 1em 2em;
+}
+
+
+/* collections styling */
+
+.collection{
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ margin: 0 10em;
+ flex-wrap:wrap;
+
+}
+
+.collectionItem{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    margin-bottom: 1em;
+}
+
+.collectionItem img{
+    width: 15em;
+    margin-bottom: 1em;
+    border-radius: 1em;
+}
+
+.collectionItem p{
+    margin:0;
+}
+
+.collectionTitle{
+ display:flex;
+    justify-content:center;
+    padding: 2em 0;
+}
+
+.latestWork .seeMore{
+    display:flex;
+    justify-content:center;
+    padding: 2em 0;
+    text-decoration:none;
+}
